@@ -40,3 +40,18 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .env*.local
+
+# security hygiene
+.env
+.env.*
+!.env.example
+!.env.template
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.pyc
+graphify-out/
+playwright-report/
+test-results/
+.turbo/
